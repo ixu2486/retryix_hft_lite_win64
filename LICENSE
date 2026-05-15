@@ -1,0 +1,107 @@
+RetryIX HFT Lite SDK Evaluation License v1.0
+
+Copyright (c) RetryIX. All rights reserved.
+
+IMPORTANT: This is not an open-source license. The RetryIX HFT Lite SDK is
+provided for personal, academic, research, demonstration, and non-commercial
+evaluation use only, unless a separate written commercial license is granted by
+RetryIX.
+
+1. Definitions
+
+"Software" means the RetryIX HFT Lite SDK, including source code, object code,
+binary files, headers, examples, documentation, and any related materials
+provided in this repository or package.
+
+"Non-Commercial Evaluation Use" means use for personal testing, academic study,
+research evaluation, demonstration, interoperability review, benchmark review,
+or partner onboarding where the Software is not used to generate revenue,
+provide paid services, operate a commercial system, or support proprietary
+production operations.
+
+"Commercial Use" includes, but is not limited to:
+- use in or for paid products, paid services, SaaS, cloud services, hosted APIs,
+  commercial analytics, trading systems, financial products, risk/alpha
+  platforms, enterprise appliances, consulting deliverables, or internal
+  proprietary business operations;
+- integration into commercial software, hardware, firmware, appliances, or
+  managed services;
+- redistribution, sublicensing, resale, or offering the Software or derivative
+  works as part of a commercial package;
+- production use in institutional trading, proprietary trading, market making,
+  broker/dealer systems, exchange connectivity, or enterprise risk systems.
+
+2. Permitted Uses
+
+Subject to this license, you may:
+- download, copy, and use the Software for Non-Commercial Evaluation Use;
+- run examples, tests, and local demonstrations;
+- evaluate the public API, binary interface, and JSON demo behavior;
+- create internal notes, benchmarks, and feedback for evaluation purposes.
+
+3. Restrictions
+
+You may not, without a separate written commercial license from RetryIX:
+- use the Software for any Commercial Use;
+- sell, sublicense, rent, lease, host, or commercially distribute the Software;
+- integrate the Software into a commercial product, service, appliance, or
+  proprietary production workflow;
+- use the Software to provide paid trading, analytics, market data, risk,
+  execution, signal, or cloud services;
+- remove or alter copyright, license, attribution, or commercial-license notices;
+- represent the Software as a production trading system, exchange gateway,
+  broker API, order placement system, or regulated financial service.
+
+4. Public Boundary
+
+The Software is a public-safe application-layer signal/risk evaluation package.
+It is not a production trading system and does not include broker connectivity,
+exchange gateways, order placement, private runtime internals, proprietary
+scheduling/routing internals, hardware-specific acceleration internals, or
+patent-sensitive implementation details.
+
+5. Commercial Licensing
+
+Commercial use requires a separate written commercial license from RetryIX.
+For licensing inquiries, contact:
+
+ice____@msn.com
+
+6. Contributions
+
+Unless otherwise agreed in writing, any contribution submitted to the project is
+provided under this same license. Contributors represent that they have the
+right to submit the contribution.
+
+7. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, AVAILABILITY, OR FITNESS
+FOR TRADING, INVESTMENT, FINANCIAL, OR PRODUCTION USE.
+
+8. Limitation of Liability
+
+IN NO EVENT SHALL RETRYIX, ITS AUTHORS, COPYRIGHT HOLDERS, OR CONTRIBUTORS BE
+LIABLE FOR ANY CLAIM, DAMAGES, LOSSES, TRADING LOSSES, LOST PROFITS, BUSINESS
+INTERRUPTION, DATA LOSS, OR OTHER LIABILITY ARISING FROM OR RELATED TO THE
+SOFTWARE, WHETHER IN CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, OR OTHERWISE.
+
+9. No Financial Advice
+
+The Software is provided for technical evaluation only. It does not provide
+financial, investment, trading, legal, tax, or regulatory advice. Any market,
+signal, latency, risk, or intent outputs are demonstration outputs only and must
+not be relied upon for live trading or financial decisions.
+
+10. Termination
+
+Any use outside the permitted scope automatically terminates the rights granted
+under this license. Upon termination, you must stop using the Software and
+delete any copies in your possession, unless a separate written license permits
+continued use.
+
+11. Separate Agreements
+
+If you have a separate signed commercial agreement with RetryIX, that agreement
+controls to the extent it conflicts with this license.

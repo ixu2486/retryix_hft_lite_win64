@@ -1,0 +1,25 @@
+{
+  "checkpoint": "retryix_hft_lite_gateway_closure_rc1",
+  "category": "evaluation",
+  "counts": {
+    "intent_total": 0,
+    "ack_total": 0,
+    "reject_total": 0,
+    "fill_total": 0,
+    "partial_fill_total": 0,
+    "cancel_ack_total": 0
+  },
+  "ghost_order": {
+    "detected_count": 0,
+    "rate": 0.0
+  },
+  "reconcile": {
+    "success_rate": 0.0,
+    "status": "passed_or_failed"
+  },
+  "notes": [
+    "public-safe closure summary only",
+    "no private route model disclosed"
+  ]
+}
+

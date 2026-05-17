@@ -1,0 +1,19 @@
+{
+  "checkpoint": "retryix_hft_lite_eval_telemetry_summary",
+  "category": "evaluation",
+  "risk_gate": {
+    "allow_count": 0,
+    "throttle_count": 0,
+    "block_count": 0
+  },
+  "queue_fill_estimation": {
+    "queue_position_model_status": "enabled_or_disabled",
+    "fill_probability_model_status": "enabled_or_disabled"
+  },
+  "safety": {
+    "evaluation_only": true,
+    "production_gateway_included": false
+  },
+  "status": "passed_or_failed"
+}
+
